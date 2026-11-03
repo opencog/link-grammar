@@ -1,4 +1,4 @@
-Version 5.13.1 (Maybe in 2026?)
+Version 5.13.1 (3 November 2026)
  * Fix CC passing in Makefile.am #1540
  * link_grammar.i: Use PyLong_* instead of PyInt_* #1543
  * node.js dependencies update. Security issue #1
