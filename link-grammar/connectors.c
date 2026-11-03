@@ -166,7 +166,7 @@ static void set_condesc_length_limit(Dictionary dict, const Exp *e, int length_l
 		restart_cn = cn;
 
 		const char *wc_str = econlist[en]->more->string;
-		char *uc_wildcard = strchr(wc_str, LENGTH_LINIT_WILD_TYPE);
+		const char *uc_wildcard = strchr(wc_str, LENGTH_LINIT_WILD_TYPE);
 
 		for (; cn < ct->num_con; cn++)
 		{

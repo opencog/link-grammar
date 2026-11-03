@@ -129,7 +129,7 @@ static bool contains_digits(const char * s, locale_t dict_locale)
 /**
  * Search in s the first character from utf-8 string xc.
  */
-static char *utf8_str1chr(const char *s, const char *xc)
+static const char *utf8_str1chr(const char *s, const char *xc)
 {
 	int len = utf8_charlen(xc);
 	if (len < 0) return NULL; /* Invalid UTF-8 */

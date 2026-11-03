@@ -284,10 +284,10 @@ Dict_node * strict_lookup_list(const Dictionary dict, const char *s)
  */
 Dict_node * dict_node_wild_lookup(Dictionary dict, const char *s)
 {
-	char * ds = strrchr(s, SUBSCRIPT_DOT); /* Only the rightmost dot is a
-	                                          candidate for SUBSCRIPT_DOT */
-	char * ws = strrchr(s, WILD_TYPE);     /* A SUBSCRIPT_DOT can only appear
-                                             after a wild-card */
+	const char * ds = strrchr(s, SUBSCRIPT_DOT); /* Only the rightmost dot is a
+	                                                candidate for SUBSCRIPT_DOT */
+	const char * ws = strrchr(s, WILD_TYPE);     /* A SUBSCRIPT_DOT can only
+                                                   appear after a wild-card */
 	Dict_node * result;
 	char * stmp = strdupa(s);
 

@@ -58,7 +58,7 @@ bool is_macro(const char *w)
 {
 	if (w[0] == '<')
 	{
-		char *end = strchr(w, '>');
+		const char *end = strchr(w, '>');
 		if (end == NULL) return false;
 		if ((end[1] == '\0') || (end[1] == SUBSCRIPT_MARK)) return true;
 	}
