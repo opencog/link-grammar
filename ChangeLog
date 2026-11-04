@@ -1,5 +1,5 @@
-Version 5.13.2 (Probably in 2027)
- * Nothing yet.
+Version 5.13.2 (4 November 2026)
+ * Fix compilation error in previous release! Ouch!
 
 Version 5.13.1 (3 November 2026)
  * Fix CC passing in Makefile.am #1540

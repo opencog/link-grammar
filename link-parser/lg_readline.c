@@ -328,7 +328,7 @@ static unsigned char lg_complete(EditLine *el, int ch)
 		 * normally displayed by most programs. The code after
 		 * _el_fn_complete() restores its temporary changes. */
 #if defined O_DIRECTORY && defined O_PATH
-		const wchar_t *dn_end = wcsrchr(word_start, L'/');
+		wchar_t *dn_end = (wchar_t*) wcsrchr(word_start, L'/');
 		int cwdfd = -1;
 
 		if (dn_end != NULL)
