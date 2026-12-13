@@ -27,10 +27,8 @@ from linkgrammar import (Sentence, Linkage, ParseOptions, Link, Dictionary,
 
 print(clg.linkgrammar_get_configuration())
 NO_SQLITE_ERROR = ''
-# USE_SQLITE is currently not used in the MSVC build.
-if re.search(r'_MSC_FULL_VER', clg.linkgrammar_get_configuration()) and \
-   not re.search(r'USE_SQLITE', clg.linkgrammar_get_configuration()):
-    NO_SQLITE_ERROR = 'Library is not configures with SQLite support'
+if not re.search(r'HAVE_SQLITE3', clg.linkgrammar_get_configuration()):
+    NO_SQLITE_ERROR = 'Library is not configured with SQLite support'
 
 NOT_COMPILED_WITH_PCRE2 = ''
 if not re.search(r'HAVE_PCRE2_H', clg.linkgrammar_get_configuration()):
