@@ -1,5 +1,5 @@
-Version 5.13.3 (Probably 2027)
- * Nothing yet.
+Version 5.13.3 (XXX TODO Probably 2027)
+ * Allow unit tests to pass even when sqlite3 is not installed.
 
 Version 5.13.2 (4 November 2026)
  * Fix compilation error in previous release! Ouch!
